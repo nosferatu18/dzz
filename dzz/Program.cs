@@ -60,7 +60,7 @@ namespace @interface
     {
         public void Voice()
         {
-            Console.WriteLine("что он делает вообще?");
+            Console.WriteLine("чирик-чирик");
         }
     }
 
