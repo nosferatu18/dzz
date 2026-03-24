@@ -32,7 +32,7 @@ namespace @interface
         }
         public void lives()
         {
-            Console.WriteLine("Сколько раз почах кот?");
+            Console.WriteLine("Сколько раз покинул нас кот?");
             int jizn = 9;
             int jizn2 = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine($"у кота осталось {jizn - jizn2} жизней");
